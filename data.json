@@ -2174,19 +2174,6 @@
    "off": false
   },
   {
-   "key": "xmxj728a5pu6b",
-   "slotId": null,
-   "orig": null,
-   "date": "2026-12-13",
-   "time": "12:00",
-   "sid": "s8",
-   "subj": "б",
-   "topic": "",
-   "note": "",
-   "hw": "",
-   "off": false
-  },
-  {
    "key": "w22|2026-12-12",
    "slotId": "w22",
    "orig": "2026-12-12",
@@ -2245,6 +2232,7 @@
   null
  ],
  "del": [
-  "rec:xmxj71x4mxywu"
+  "rec:xmxj71x4mxywu",
+  "rec:xmxj728a5pu6b"
  ]
 }
